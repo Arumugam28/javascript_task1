@@ -12,6 +12,7 @@ function setFieldState(inputElement, errorElement, errorMessage) {
   return true;
 }
 
+
 function validateEmail(inputElement, errorElement) {
   const value = inputElement.value.trim();
   if (!value) {

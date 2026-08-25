@@ -6,6 +6,7 @@ const MOCK_CREDENTIALS = {
 function renderLoginPage() {
   const app = document.getElementById('app');
 
+  
   app.innerHTML = `
     <main class="card-container">
       <h2>Sign In</h2>

@@ -8,6 +8,7 @@ function renderHomePage(userEmail) {
       <button id="logoutBtn" class="submit-btn logout-btn">Log Out</button>
     </main>
   `;
+  
 
   document.getElementById('userEmailDisplay').textContent = userEmail;
 

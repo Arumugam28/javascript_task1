@@ -110,6 +110,7 @@ input.input-valid {
   transition: background-color 0.2s ease;
 }
 
+
 .submit-btn:hover {
   background-color: #1d4ed8;
 }
